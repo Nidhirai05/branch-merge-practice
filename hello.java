@@ -2,7 +2,8 @@
 public class hello {
 
 	public static void main(String[] args) {
-		System.out.print("Hello World");
+		System.out.print("Hello CDAC");
+		System.out.print("from developer 2");
 
 	}
 
